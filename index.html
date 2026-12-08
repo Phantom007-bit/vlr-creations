@@ -223,7 +223,7 @@
         select, input[type="number"] { width: 100%; padding: 14px; border: 2px solid var(--border); border-radius: var(--radius); font-size: 15px; background: var(--surface); outline: none; margin-bottom: 25px; cursor: pointer; font-weight: 500; appearance: none; transition: var(--transition);}
         select:focus, input[type="number"]:focus { border-color: var(--accent); }
         .select-wrapper { position: relative; }
-        .select-wrapper::after { content: '▼'; font-size: 10px; position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: var(--primary); pointer-events: none; }
+        .select-wrapper::after { content: ''; width: 8px; height: 8px; position: absolute; right: 18px; top: 50%; border: solid var(--primary); border-width: 0 2px 2px 0; transform: translateY(-70%) rotate(45deg); pointer-events: none; }
         
         @media (min-width: 768px) {
             .product-container { grid-template-columns: 1.2fr 1fr; gap: 80px; padding: 60px 20px; }
@@ -233,7 +233,7 @@
             .divider { margin: 30px 0; }
             .input-label { font-size: 13px; letter-spacing: 1.5px; margin-bottom: 12px; }
             select, input[type="number"] { padding: 18px; font-size: 16px; margin-bottom: 35px; }
-            .select-wrapper::after { right: 20px; font-size: 12px; }
+            .select-wrapper::after { right: 22px; }
         }
 
         /* --- BUTTONS --- */
