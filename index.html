@@ -3,7 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VLR Global Concept creates custom branded clothing, corporate wear, sportswear and promotional gifts in Nigeria. Request a bulk order quote on WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="VLR Global Concept | Custom Branded Wear">
+    <meta property="og:description" content="Custom branded clothing, corporate wear and promotional gifts. Request a bulk order quote from VLR Global Concept in Nigeria.">
+    <meta property="og:image" content="social-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VLR Global Concept | Custom Branded Wear">
+    <meta name="twitter:description" content="Custom branded clothing, corporate wear and promotional gifts. Request a bulk order quote in Nigeria.">
+    <meta name="twitter:image" content="social-preview.jpg">
     <title>VLR Global Concept | Premium Custom Print Studio</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
@@ -88,7 +98,7 @@
 
         /* --- CATEGORY GRID --- */
         .category-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 1250px; margin: 0 auto; padding: 0 15px; }
-        .category-card { background: var(--surface); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); transition: var(--transition); cursor: pointer; text-align: left; padding-bottom: 20px; }
+        .category-card { display: block; color: inherit; text-decoration: none; background: var(--surface); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); transition: var(--transition); cursor: pointer; text-align: left; padding-bottom: 20px; }
         .category-card:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(11, 0, 147, 0.08); border-color: var(--accent); }
         .img-wrapper { overflow: hidden; height: 250px; width: 100%; margin-bottom: 15px; border-bottom: 1px solid var(--border); }
         .category-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
@@ -169,6 +179,8 @@
         .contact-container { max-width: 1200px; margin: 0 auto; padding: 0 15px; display: grid; grid-template-columns: 1fr; gap: 20px; }
         .contact-card { background: var(--surface); padding: 30px 20px; border-radius: var(--radius); border: 1px solid var(--border); }
         .contact-card h3 { font-size: 24px; font-weight: 800; margin-bottom: 20px; letter-spacing: -0.5px; color: var(--primary);}
+        .legal-card p { margin-bottom: 16px; }
+        .legal-card h3:not(:first-child) { margin-top: 12px; }
         .info-group { margin-bottom: 20px; }
         .info-group h4 { font-size: 12px; text-transform: uppercase; color: var(--accent); letter-spacing: 1px; margin-bottom: 5px; font-weight: 700; }
         .info-group p { font-size: 15px; font-weight: 500; }
@@ -280,12 +292,12 @@
 <body>
 
     <header>
-        <div class="logo" onclick="switchTab('home')">
+        <a class="logo" href="?page=home" aria-label="VLR Global Concept home">
             <img src="VLR LOGO PNG.jpg" alt="VLR Logo" style="height: 30px;">
-        </div>
-        <nav class="nav-tabs">
-            <button class="tab-btn active" onclick="switchTab('home')">Home</button>
-            <button class="tab-btn" onclick="switchTab('shop')">Catalog</button>
+        </a>
+        <nav class="nav-tabs" aria-label="Main navigation">
+            <button type="button" class="tab-btn active" aria-current="page" aria-controls="home" onclick="switchTab('home')">Home</button>
+            <button type="button" class="tab-btn" aria-controls="shop" onclick="switchTab('shop')">Catalog</button>
         </nav>
     </header>
 
@@ -295,7 +307,7 @@
         <section class="hero">
             <h1 class="reveal">Customized Wears &<br>Corporate Branding.</h1>
             <p class="reveal">VLR Global Concept delivers world-class custom garments, sports wear, masks, and corporate gift items across Nigeria.</p>
-            <button class="btn btn-white reveal" style="max-width: 240px; margin: 0 auto; color: var(--primary);" onclick="switchTab('shop'); loadProduct('round_shirts');">View Catalog</button>
+            <button type="button" class="btn btn-white reveal" style="max-width: 240px; margin: 0 auto; color: var(--primary);" onclick="loadProduct('round_shirts')">View Catalog</button>
             
             <div class="trust-badges reveal">
                 <div class="badge"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg> MOQ: 25-50pcs</div>
@@ -323,61 +335,61 @@
         
         <!-- 8-ITEM CATALOG GRID -->
         <section class="category-grid">
-            <div class="category-card reveal" onclick="loadProduct('round_shirts')">
+            <a class="category-card reveal" href="?product=round_shirts" onclick="loadProduct('round_shirts', event)">
                 <div class="img-wrapper"><img src="round_shirts.jpg" alt="Branded Round T-Shirts" class="category-img"></div>
                 <h3>Branded Round T-Shirts</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('collar_shirts')">
+            <a class="category-card reveal" href="?product=collar_shirts" onclick="loadProduct('collar_shirts', event)">
                 <div class="img-wrapper"><img src="collar_shirts.jpg" alt="Branded Collar T-Shirts" class="category-img"></div>
                 <h3>Branded Collar T-Shirts</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('hoodies')">
+            <a class="category-card reveal" href="?product=hoodies" onclick="loadProduct('hoodies', event)">
                 <div class="img-wrapper"><img src="hoodies.jpg" alt="Hoodies" class="category-img"></div>
                 <h3>Hoodies</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('joggers')">
+            <a class="category-card reveal" href="?product=joggers" onclick="loadProduct('joggers', event)">
                 <div class="img-wrapper"><img src="joggers.jpg" alt="Joggers" class="category-img"></div>
                 <h3>Joggers</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('caps')">
+            <a class="category-card reveal" href="?product=caps" onclick="loadProduct('caps', event)">
                 <div class="img-wrapper"><img src="caps.jpg" alt="Caps" class="category-img"></div>
                 <h3>Caps</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('masks')">
+            <a class="category-card reveal" href="?product=masks" onclick="loadProduct('masks', event)">
                 <div class="img-wrapper"><img src="masks.jpg" alt="Masks" class="category-img"></div>
                 <h3>Masks</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('throw_pillows')">
+            <a class="category-card reveal" href="?product=throw_pillows" onclick="loadProduct('throw_pillows', event)">
                 <div class="img-wrapper"><img src="throw_pillows.jpg" alt="Throw Pillows" class="category-img"></div>
                 <h3>Throw Pillows</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
 
-            <div class="category-card reveal" onclick="loadProduct('gift_items')">
+            <a class="category-card reveal" href="?product=gift_items" onclick="loadProduct('gift_items', event)">
                 <div class="img-wrapper"><img src="gift_items.jpg" alt="Gift Items" class="category-img"></div>
                 <h3>Gift Items</h3>
                 <p>Custom Quote</p>
                 <span class="category-link">Order Now &rarr;</span>
-            </div>
+            </a>
         </section>
 
         <!-- Why Trust Us -->
@@ -442,7 +454,7 @@
             </details>
             <details>
                 <summary>What is your Return and Refund Policy?</summary>
-                <div class="faq-content">Due to the custom nature of our garments, we have a strict <strong>No refunds</strong> policy. However, we stand by our quality. If any errors are from production, pieces will be returned and replaced.</div>
+                <div class="faq-content">Custom order changes or cancellation requests should be sent to us as soon as possible. We will review them against the order stage and applicable law. This does not limit your statutory consumer rights for goods that are defective or do not meet required standards.</div>
             </details>
             <details>
                 <summary>How do I send my design or logo files?</summary>
@@ -464,11 +476,11 @@
                 </div>
                 <div class="info-group">
                     <h4>📞 Direct Lines</h4>
-                    <p>Ronke Amuda (CRO): +234 802 312 1048<br>Timi Abiodun: +234 916 036 2022<br>Folu Ayodeji: +234 906 118 5662</p>
+                    <p>Ronke Amuda (CRO): <a href="tel:+2348023121048">+234 802 312 1048</a><br>Timi Abiodun: <a href="tel:+2349160362022">+234 916 036 2022</a><br>Folu Ayodeji: <a href="tel:+2349061185662">+234 906 118 5662</a></p>
                 </div>
                 <div class="info-group">
                     <h4>✉️ Email</h4>
-                    <p>vlrglobal1@gmail.com</p>
+                    <p><a href="mailto:vlrglobal1@gmail.com">vlrglobal1@gmail.com</a></p>
                 </div>
             </div>
             <div class="contact-card" style="background: var(--primary); color: white; display: flex; flex-direction: column; justify-content: center; border: none; box-shadow: 0 10px 30px rgba(11,0,147,0.2);">
@@ -481,25 +493,17 @@
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer>
-            <div class="logo" style="justify-content: center; color: white;">
-                <img src="VLR LOGO PNG.jpg" alt="VLR Logo" style="height: 30px;">
-            </div>
-            <p style="color: #e0e7ff; font-size: 14px; margin-top: 10px;">&copy; 2026 VLR Global Concept (CRBN 203785). All rights reserved.</p>
-           
-        </footer>
     </div>
 
     <!-- TAB 2: DYNAMIC SHOP -->
     <div id="shop" class="tab-content">
         <main class="product-container">
             <section class="product-gallery">
-                <img id="main-product-img" src="INSERT_IMAGE_HERE.jpg" alt="Product Mockup">
+                <img id="main-product-img" src="round_shirts.jpg" alt="Branded Round T-Shirts">
             </section>
 
             <section class="product-details">
-                <label class="input-label">Change Product</label>
+                <label class="input-label" for="master-product-select">Change Product</label>
                 <div class="select-wrapper">
                     <select id="master-product-select" onchange="loadProduct(this.value)">
                         <option value="round_shirts">Branded Round T-Shirts</option>
@@ -518,7 +522,7 @@
                 <p id="product-desc" style="color: var(--text-muted); margin-bottom: 20px; font-size: 16px;">Premium customised round neck shirts for individuals and corporate branding.</p>
                 <div class="divider"></div>
 
-                <label class="input-label">Color Profile</label>
+                <label class="input-label" for="color-select">Color Profile</label>
                 <div class="select-wrapper">
                     <select id="color-select">
                         <option value="VLR Deep Blue">VLR Deep Blue</option>
@@ -528,12 +532,13 @@
                 </div>
 
                 <div id="size-container">
-                    <label class="input-label">Size Breakdown Request</label>
-                    <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 20px;">Please provide a specific size breakdown (S, M, L, XL, XXL) to our team during the WhatsApp confirmation phase.</p>
+                    <label class="input-label" for="size-breakdown">Size Breakdown Request</label>
+                    <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 10px;">Enter quantities by size (for example: S: 5, M: 10, L: 10). The total must match your order quantity.</p>
+                    <input type="text" id="size-breakdown" aria-label="Size breakdown" placeholder="S: 5, M: 10, L: 10" style="width: 100%; padding: 14px; border: 2px solid var(--border); border-radius: var(--radius); font-size: 15px; background: var(--surface); margin-bottom: 25px;">
                 </div>
 
-                <label class="input-label">Total Quantity (MOQ 25-50pcs Applies)</label>
-                <input type="number" id="quantity" value="25" min="25">
+                <label class="input-label" for="quantity">Total Quantity (MOQ 25-50pcs Applies)</label>
+                <input type="number" id="quantity" value="25" min="25" step="1">
                 
                 <div style="background: var(--background); padding: 15px; border-radius: 8px; border: 1px dashed var(--border); margin-bottom: 25px;">
                     <p style="font-size:13px; color:var(--text-main); font-weight: 600;">📎 Artwork Submission:</p>
@@ -545,17 +550,69 @@
         </main>
     </div>
 
+    <main id="privacy" class="tab-content" aria-labelledby="privacy-title">
+        <div class="section-header">
+            <h2 id="privacy-title">Privacy Policy</h2>
+            <p>How VLR Global Concept handles information used for quote requests and orders.</p>
+        </div>
+        <article class="contact-card legal-card" style="max-width: 900px; margin: 0 auto;">
+            <h3>Information and purpose</h3>
+            <p>This website keeps your quote cart in your browser using local storage until you remove the items or clear your browser data. It does not send the cart to VLR automatically. If you choose to continue through WhatsApp, the product, colour, quantity and size details are placed in a message for you to review and send. VLR may receive your name, contact details, order requirements and artwork when you contact us by WhatsApp or email.</p>
+            <p>VLR Global Concept, Lagos, Nigeria, uses information you send to respond to inquiries, prepare quotes, process orders, communicate about delivery and meet applicable legal or accounting obligations. The basis for quote and order processing is taking steps at your request before a contract and, where an order is accepted, performing that contract. Records may also be retained where required by law or to establish or respond to a claim.</p>
+            <p>VLR does not use this website to make automated decisions about whether to accept or reject a quote request.</p>
+
+            <h3>Services used and retention</h3>
+            <p>WhatsApp is an external service. Your information is shared with it only if you choose to send a message or file there, and its own privacy terms apply. This site also loads the Outfit font from Google Fonts. The website hosting provider may process technical connection information to deliver the site. These providers may process information under their own terms and in other locations.</p>
+            <p>The cart remains in your browser until you remove it or clear browser data. VLR keeps inquiry and order communications only as long as needed to handle the request, fulfil an order, meet legal or accounting obligations, and resolve disputes. You can ask what information VLR holds and how long it is retained by contacting <a href="mailto:vlrglobal1@gmail.com">vlrglobal1@gmail.com</a>.</p>
+
+            <h3>Your choices and rights</h3>
+            <p>You may ask VLR to provide access to or correct your personal information, or request erasure, restriction or objection where applicable. Contact us by email or at <a href="tel:+2348023121048">+234 802 312 1048</a>. You can remove the locally stored quote cart at any time using “Clear Request” or your browser’s site data controls. You may also lodge a complaint with the <a href="https://ndpc.gov.ng/" target="_blank" rel="noopener noreferrer">Nigeria Data Protection Commission</a>.</p>
+            <p><strong>Last updated:</strong> 8 December 2026</p>
+        </article>
+    </main>
+
+    <main id="terms" class="tab-content" aria-labelledby="terms-title">
+        <div class="section-header">
+            <h2 id="terms-title">Terms of Use and Sale</h2>
+            <p>Information for customers requesting custom products and bulk quotes.</p>
+        </div>
+        <article class="contact-card legal-card" style="max-width: 900px; margin: 0 auto;">
+            <h3>Quotes and orders</h3>
+            <p>Products on this site are offered by custom quote. Sending a request through WhatsApp is an inquiry and does not itself confirm an order or fix a price. VLR will confirm the product, artwork, quantity, price, payment arrangement and delivery details with you. An order is accepted when VLR confirms it in writing and you accept the agreed quote or invoice.</p>
+            <p>The minimum order quantity is generally 25–50 pieces depending on the product and customization. The stated one-week turnaround is an estimate from payment and depends on the order size and complexity. Any applicable delivery charges, timing and payment details will be stated in the quote or invoice.</p>
+
+            <h3>Custom artwork and product information</h3>
+            <p>You are responsible for having permission to use artwork, logos and other materials you submit. Please review the product, colour, size breakdown, quantity and artwork details in the written confirmation before production. Product images are examples; the final appearance can vary with materials and the approved artwork.</p>
+
+            <h3>Changes, returns and consumer rights</h3>
+            <p>Send change or cancellation requests to VLR promptly. Whether a change can be made depends on the order stage and the agreement confirmed for that order. If goods are defective or do not meet required standards, contact VLR with your order details so the issue can be reviewed and an applicable remedy arranged. Remedies under applicable law may include repair, replacement or refund. Nothing in these terms removes rights or remedies available under Nigerian consumer protection law.</p>
+            <p>For questions about an order, contact <a href="mailto:vlrglobal1@gmail.com">vlrglobal1@gmail.com</a> or <a href="tel:+2348023121048">+234 802 312 1048</a>. These terms are governed by applicable laws of Nigeria.</p>
+            <p><strong>Last updated:</strong> 8 December 2026</p>
+        </article>
+    </main>
+
+    <footer>
+        <div class="logo" style="justify-content: center; color: white;">
+            <img src="VLR LOGO PNG.jpg" alt="VLR Logo" style="height: 30px;">
+        </div>
+        <nav class="footer-links" aria-label="Footer links">
+            <a href="?page=privacy">Privacy Policy</a>
+            <a href="?page=terms">Terms of Use and Sale</a>
+        </nav>
+        <p style="color: #e0e7ff; font-size: 14px; margin-top: 10px;">&copy; 2026 VLR Global Concept (CRBN 203785). All rights reserved.</p>
+    </footer>
+
     <!-- FLOATING CART & DRAWER -->
-    <button id="floating-cart-btn" class="floating-cart">
+    <button type="button" id="floating-cart-btn" class="floating-cart" aria-label="Open quote cart">
         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 20a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm7 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-9.8-2h11.6L21 6H6l-1.5-4H1v2h2.2l1.6 4.3.4 1.2.6 1.5 1.4 3.6c.2.5.6.8 1.1.8z"/></svg>
-        Cart <span id="cart-counter-badge">0</span>
+        Cart <span id="cart-counter-badge" aria-live="polite" aria-atomic="true">0</span>
     </button>
 
     <div class="cart-overlay" id="cart-overlay"></div>
-    <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
         <div class="drawer-header">
-            <h2>Your Quote Request</h2>
-            <button id="close-drawer-btn" class="close-btn">&times;</button>
+            <h2 id="cart-title">Your Quote Request</h2>
+            <button type="button" id="close-drawer-btn" class="close-btn" aria-label="Close quote cart">&times;</button>
         </div>
         <div id="cart-items-list" class="cart-items-container"></div>
         <div class="drawer-footer" id="drawer-footer">
@@ -634,9 +691,12 @@
         };
 
         let currentLoadedProduct = 'round_shirts';
+        document.getElementById('main-product-img').src = productCatalog.round_shirts.image;
 
-        function loadProduct(productId) {
+        function loadProduct(productId, event = null, updateUrl = true) {
+            if (event) event.preventDefault();
             const product = productCatalog[productId];
+            if (!product) return;
             currentLoadedProduct = productId;
 
             document.getElementById('product-title').innerText = product.name;
@@ -646,6 +706,7 @@
             const imgEl = document.getElementById('main-product-img');
             imgEl.style.opacity = '0';
             setTimeout(() => { imgEl.src = product.image; imgEl.style.opacity = '1'; }, 150);
+            imgEl.alt = product.name;
 
             document.getElementById('master-product-select').value = productId;
 
@@ -654,8 +715,21 @@
             product.colors.forEach(color => { colorSelect.innerHTML += `<option value="${color}">${color}</option>`; });
 
             document.getElementById('size-container').style.display = product.hasSizes ? 'block' : 'none';
+            document.getElementById('size-breakdown').value = '';
 
-            switchTab('shop');
+            if (updateUrl) {
+                const url = new URL(window.location.href);
+                url.search = '';
+                url.searchParams.set('product', productId);
+                history.pushState({}, '', url.pathname + url.search + url.hash);
+            }
+            switchTab('shop', false);
+            document.title = `${product.name} | VLR Global Concept`;
+            document.querySelector('meta[name="description"]').content = `${product.desc} Request a custom bulk quote from VLR Global Concept in Nigeria.`;
+            document.querySelector('meta[property="og:title"]').content = `${product.name} | VLR Global Concept`;
+            document.querySelector('meta[property="og:description"]').content = `${product.desc} Request a custom bulk quote in Nigeria.`;
+            document.querySelector('meta[property="og:image"]').content = product.image;
+            document.querySelector('meta[name="twitter:image"]').content = product.image;
         }
 
         // --- SCROLL ANIMATION ---
@@ -665,29 +739,91 @@
         document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
         // --- TAB SWITCHING ---
-        function switchTab(tabId) {
-            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
-            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+        function switchTab(tabId, updateUrl = true) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+                tab.setAttribute('aria-hidden', 'true');
+            });
+            document.querySelectorAll('.nav-tabs .tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+                btn.removeAttribute('aria-current');
+            });
             document.getElementById(tabId).classList.add('active');
+            document.getElementById(tabId).setAttribute('aria-hidden', 'false');
             
-            const navBtn = document.querySelector(`.tab-btn[onclick="switchTab('${tabId}')"]`);
-            if(navBtn) navBtn.classList.add('active');
+            const navBtn = document.querySelector(`.nav-tabs .tab-btn[onclick="switchTab('${tabId}')"]`);
+            if (navBtn) {
+                navBtn.classList.add('active');
+                navBtn.setAttribute('aria-current', 'page');
+            }
+            if (updateUrl) {
+                const url = new URL(window.location.href);
+                url.search = '';
+                if (tabId !== 'home' && tabId !== 'shop') url.searchParams.set('page', tabId);
+                history.pushState({}, '', url.pathname + url.search + url.hash);
+            }
+            const pageTitles = {
+                home: ['VLR Global Concept | Premium Custom Print Studio', 'VLR Global Concept creates custom branded clothing, corporate wear, sportswear and promotional gifts in Nigeria. Request a bulk order quote on WhatsApp.'],
+                shop: ['Catalog | VLR Global Concept', 'Browse custom branded clothing, corporate wear and promotional gifts from VLR Global Concept in Nigeria.'],
+                privacy: ['Privacy Policy | VLR Global Concept', 'Read how VLR Global Concept handles information used for quote requests and orders.'],
+                terms: ['Terms of Use and Sale | VLR Global Concept', 'Terms for custom products and bulk quote requests from VLR Global Concept.']
+            };
+            const [title, description] = pageTitles[tabId] || pageTitles.home;
+            document.title = title;
+            document.querySelector('meta[name="description"]').content = description;
+            document.querySelector('meta[property="og:title"]').content = title;
+            document.querySelector('meta[property="og:description"]').content = description;
+            document.querySelector('meta[property="og:image"]').content = 'social-preview.jpg';
+            document.querySelector('meta[name="twitter:image"]').content = 'social-preview.jpg';
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
+        function showRouteFromUrl() {
+            const url = new URL(window.location.href);
+            const productId = url.searchParams.get('product');
+            const page = url.searchParams.get('page');
+            if (productId && productCatalog[productId]) loadProduct(productId, null, false);
+            else switchTab(['home', 'shop', 'privacy', 'terms'].includes(page) ? page : 'home', false);
+        }
+
+        window.addEventListener('popstate', showRouteFromUrl);
+        showRouteFromUrl();
+
         // --- ADD TO CART LOGIC ---
-        let cart = [];
+        let cart = JSON.parse(localStorage.getItem('vlrQuoteCart') || '[]');
+        document.getElementById('cart-counter-badge').innerText = cart.length;
         document.getElementById('add-to-cart-btn').addEventListener('click', function() {
             const product = productCatalog[currentLoadedProduct];
+            const quantityInput = document.getElementById('quantity');
+            const quantity = Number(quantityInput.value);
+            if (!Number.isInteger(quantity) || quantity < 25) {
+                alert('Please enter a whole number of at least 25 pieces.');
+                quantityInput.focus();
+                return;
+            }
+
+            const sizeBreakdown = product.hasSizes ? document.getElementById('size-breakdown').value.trim() : '';
+            if (product.hasSizes) {
+                const entries = sizeBreakdown.match(/(?:^|,\s*)[A-Za-z0-9]+\s*:\s*\d+/g) || [];
+                const parsedEntries = entries.map(entry => entry.replace(/^,\s*/, '').match(/^([A-Za-z0-9]+)\s*:\s*(\d+)$/));
+                const parsedTotal = parsedEntries.reduce((sum, entry) => sum + (entry ? Number(entry[2]) : 0), 0);
+                if (!sizeBreakdown || parsedEntries.some(entry => !entry) || parsedEntries.length !== sizeBreakdown.split(',').length || parsedTotal !== quantity || parsedEntries.some(entry => Number(entry[2]) < 1)) {
+                    alert('Please enter a valid size breakdown whose quantities add up to the total order quantity.');
+                    document.getElementById('size-breakdown').focus();
+                    return;
+                }
+            }
 
             const newItem = {
                 productName: product.name, 
                 color: document.getElementById('color-select').value,
-                quantity: document.getElementById('quantity').value,
+                quantity,
+                sizeBreakdown,
                 imgUrl: product.image 
             };
             
             cart.push(newItem);
+            localStorage.setItem('vlrQuoteCart', JSON.stringify(cart));
             document.getElementById('cart-counter-badge').innerText = cart.length;
             this.innerText = "✓ Added to Quote";
             this.style.backgroundColor = "var(--danger)"; 
@@ -702,6 +838,7 @@
         // --- CLEAR CART LOGIC ---
         document.getElementById('clear-cart-btn').addEventListener('click', function() {
             cart = [];
+            localStorage.removeItem('vlrQuoteCart');
             document.getElementById('cart-counter-badge').innerText = '0';
             openDrawer(); 
         });
@@ -711,8 +848,10 @@
         const overlay = document.getElementById('cart-overlay');
         const cartList = document.getElementById('cart-items-list');
         const drawerFooter = document.getElementById('drawer-footer');
+        let cartOpener = null;
 
         function openDrawer() {
+            cartOpener = drawer.contains(document.activeElement) ? document.getElementById('floating-cart-btn') : document.activeElement;
             cartList.innerHTML = ''; 
             if (cart.length === 0) {
                 cartList.innerHTML = '<p style="text-align:center; color:var(--text-muted); margin-top: 50px; font-size: 14px;">Your request is empty.</p>';
@@ -722,24 +861,56 @@
                 cart.forEach((item, index) => {
                     cartList.innerHTML += `
                         <div class="cart-item">
-                            <img src="${item.imgUrl}" class="cart-item-img">
+                            <img src="${item.imgUrl}" class="cart-item-img" alt="${item.productName}">
                             <div class="cart-item-details">
                                 <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 4px; color: var(--primary);">${item.productName}</h4>
-                                <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 5px;">Color: ${item.color} <br> Total Qty: ${item.quantity}</p>
+                                <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 5px;">Color: ${item.color} <br> Total Qty: ${item.quantity}${item.sizeBreakdown ? `<br>Sizes: ${item.sizeBreakdown}` : ''}</p>
+                                <button type="button" onclick="removeCartItem(${index})" style="border: 0; padding: 0; background: none; color: var(--danger); cursor: pointer; font: inherit;">Remove</button>
                             </div>
                         </div>`;
                 });
             }
             drawer.classList.add('active'); 
             overlay.classList.add('active'); 
+            drawer.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
+            document.getElementById('close-drawer-btn').focus();
+        }
+
+        function removeCartItem(index) {
+            cart.splice(index, 1);
+            if (cart.length) localStorage.setItem('vlrQuoteCart', JSON.stringify(cart));
+            else localStorage.removeItem('vlrQuoteCart');
+            document.getElementById('cart-counter-badge').innerText = cart.length;
+            openDrawer();
         }
         
         function closeDrawer() { 
             drawer.classList.remove('active'); 
             overlay.classList.remove('active'); 
+            drawer.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = ''; 
+            if (cartOpener) cartOpener.focus();
         }
+
+        drawer.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeDrawer();
+                return;
+            }
+            if (event.key !== 'Tab') return;
+            const focusable = [...drawer.querySelectorAll('button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter(element => element.offsetParent !== null);
+            if (!focusable.length) return;
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first.focus();
+            }
+        });
 
         document.getElementById('floating-cart-btn').addEventListener('click', openDrawer);
         document.getElementById('close-drawer-btn').addEventListener('click', closeDrawer);
@@ -749,8 +920,8 @@
             if (cart.length === 0) return; 
             const businessWhatsAppNumber = "2348023121048"; 
             let message = `Hello *VLR Global Concept*! 👋\n\nI would like to request a quote/invoice for a bulk order:\n\n`;
-            cart.forEach((item, index) => { message += `*${index + 1}. ${item.productName}*\n- Color: ${item.color}\n- Total Quantity: ${item.quantity}\n\n`; });
-            message += `_I will attach my high-resolution HD design files and size breakdown to this chat._ \n\nPlease review and advise on pricing. Thank you!`;
+            cart.forEach((item, index) => { message += `*${index + 1}. ${item.productName}*\n- Color: ${item.color}\n- Total Quantity: ${item.quantity}${item.sizeBreakdown ? `\n- Size Breakdown: ${item.sizeBreakdown}` : ''}\n\n`; });
+            message += `_I will attach my high-resolution HD design files to this chat._ \n\nPlease review and advise on pricing. Thank you!`;
             window.open(`https://wa.me/${businessWhatsAppNumber}?text=${encodeURIComponent(message)}`, '_blank');
         });
         
